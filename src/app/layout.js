@@ -1,39 +1,40 @@
+import "./globals.css";
+
 export const metadata = {
   title: "Sana Ullah | Frontend Developer & Vibe Coder",
 
   description:
-    "Sana Ullah is a frontend developer and vibe coder building modern websites, responsive UI, creative web experiences, and high-performance applications.",
+    "Sana Ullah is a frontend developer and UI-focused web creator building modern, responsive, and high-performance websites using React and Next.js.",
 
   keywords: [
     "Sana Ullah",
-    "Frontend Developer",
-    "Vibe Coder",
-    "Next.js Developer",
+    "Frontend Developer Pakistan",
     "React Developer",
-    "Portfolio",
-    "Web Developer Pakistan",
-    "UI Designer"
+    "Next.js Portfolio",
+    "UI/UX Developer",
+    "Freelance Web Developer",
+    "Modern Web Design",
+    "Vibe Coder"
   ],
 
   authors: [{ name: "Sana Ullah" }],
-
   creator: "Sana Ullah",
 
   openGraph: {
     title: "Sana Ullah | Frontend Developer",
     description:
-      "Modern web experiences built with React, Next.js and creativity.",
-    url: "https://YOUR-VERCEL-LINK.vercel.app",
+      "Modern web experiences built with React, Next.js and clean UI design.",
+    url: "https://your-vercel-link.vercel.app",
     siteName: "Sana Portfolio",
     images: [
       {
-        url: "/profile.png",
+        url: "/profile-og.png",
         width: 1200,
-        height: 630,
-      },
+        height: 630
+      }
     ],
     locale: "en_US",
-    type: "website",
+    type: "website"
   },
 
   twitter: {
@@ -41,6 +42,18 @@ export const metadata = {
     title: "Sana Ullah | Frontend Developer",
     description:
       "Modern web experiences built with React and Next.js",
-    images: ["/profile.png"],
+    images: ["/profile-og.png"]
   },
+
+  alternates: {
+    canonical: "https://sana-portfolio-five.vercel.app/"
+  }
 };
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
