@@ -1,54 +1,46 @@
-import { Inter, JetBrains_Mono } from "next/font/google";
-import "./globals.css";
-import ThemeProvider from "@/components/ThemeProvider";
-import { profile } from "@/data/profile";
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-});
-
 export const metadata = {
-  metadataBase: new URL("https://your-domain.vercel.app"),
-  title: `${profile.name} – ${profile.title[0]}`,
-  description: profile.about.slice(0, 150),
-  keywords: ["developer", "portfolio", "full-stack", "react", "next.js"],
-  authors: [{ name: profile.name }],
+  title: "Sana Ullah | Frontend Developer & Vibe Coder",
+
+  description:
+    "Sana Ullah is a frontend developer and vibe coder building modern websites, responsive UI, creative web experiences, and high-performance applications.",
+
+  keywords: [
+    "Sana Ullah",
+    "Frontend Developer",
+    "Vibe Coder",
+    "Next.js Developer",
+    "React Developer",
+    "Portfolio",
+    "Web Developer Pakistan",
+    "UI Designer"
+  ],
+
+  authors: [{ name: "Sana Ullah" }],
+
+  creator: "Sana Ullah",
+
   openGraph: {
-    title: `${profile.name} – ${profile.title[0]}`,
-    description: profile.about.slice(0, 150),
-    images: [{ url: profile.profileImage }],
+    title: "Sana Ullah | Frontend Developer",
+    description:
+      "Modern web experiences built with React, Next.js and creativity.",
+    url: "https://YOUR-VERCEL-LINK.vercel.app",
+    siteName: "Sana Portfolio",
+    images: [
+      {
+        url: "/profile.png",
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: "en_US",
     type: "website",
   },
+
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} – ${profile.title[0]}`,
-    description: profile.about.slice(0, 150),
-    images: [profile.profileImage],
-  },
-  robots: {
-    index: true,
-    follow: true,
+    title: "Sana Ullah | Frontend Developer",
+    description:
+      "Modern web experiences built with React and Next.js",
+    images: ["/profile.png"],
   },
 };
-
-export default function RootLayout({ children }) {
-  return (
-    <html
-      lang="en"
-      className={`${inter.variable} ${jetbrainsMono.variable}`}
-      suppressHydrationWarning
-    >
-      <body className="min-h-screen antialiased">
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
-    </html>
-  );
-}
